@@ -5,10 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FCA studio | Portfolio & Comics</title>
     <meta name="description" content="Официальный сайт FCA studio. Комиксы Crystal of Life Beginning, соцсети и друзья.">
-    
-    <!-- Font Awesome Icons -->
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -17,20 +15,20 @@
         :root {
             --primary-orange: #f58631;
             --primary-orange-hover: #e07120;
-            --bg-base: #0f1115;
-            --glass-bg: rgba(255, 255, 255, 0.05);
-            --glass-border: rgba(255, 255, 255, 0.12);
-            --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            --bg-base: #12151c;
+            --glass-bg: rgba(255, 255, 255, 0.07);
+            --glass-border: rgba(255, 255, 255, 0.14);
+            --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
             --text-main: #f3f4f6;
-            --text-muted: #9ca3af;
+            --text-muted: #b0b7c3;
             --card-hover-transform: translateY(-6px);
         }
 
         [data-theme="light"] {
             --bg-base: #eef2f5;
-            --glass-bg: rgba(255, 255, 255, 0.55);
-            --glass-border: rgba(255, 255, 255, 0.4);
-            --glass-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.07);
+            --glass-bg: rgba(255, 255, 255, 0.72);
+            --glass-border: rgba(15, 23, 42, 0.12);
+            --glass-shadow: 0 8px 32px rgba(15, 23, 42, 0.08);
             --text-main: #1f2937;
             --text-muted: #4b5563;
         }
@@ -39,31 +37,24 @@
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Inter', sans-serif;
-            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
         }
 
         body {
             background-color: var(--bg-base);
             color: var(--text-main);
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             align-items: center;
             overflow-x: hidden;
-            background-image: 
-                radial-gradient(circle at 15% 15%, rgba(245, 134, 49, 0.15) 0%, transparent 40%),
-                radial-gradient(circle at 85% 85%, rgba(245, 134, 49, 0.1) 0%, transparent 40%);
-            background-attachment: fixed;
+            background-image:
+                radial-gradient(circle at 15% 15%, rgba(245, 134, 49, 0.18) 0%, transparent 45%),
+                radial-gradient(circle at 85% 85%, rgba(245, 134, 49, 0.12) 0%, transparent 45%);
+            transition: background-color 0.25s ease, color 0.25s ease;
         }
 
-        /* Glassmorphism Panel */
         .glass-panel {
             background: var(--glass-bg);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid var(--glass-border);
-            box-shadow: var(--glass-shadow);
-    </script>
-</body>
-</html>
+            backdrop-filter: blur(14px);
+            -webkit
